@@ -37,7 +37,7 @@ The **Email Security market** is estimated at **$4.5–5.2B ARR (2024)**, growin
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | [Rspamd](https://github.com/rspamd/rspamd) | [![GitHub Repo stars](https://img.shields.io/github/stars/rspamd/rspamd?style=social&color=white)](https://github.com/rspamd/rspamd/stargazers) | Advanced spam filtering system & email processing framework; foundational engine used by Proxmox & MailHook (2.6k★) |
 | [Proxmox Mail Gateway](https://github.com/proxmox/pmg-docs) | [![GitHub Repo stars](https://img.shields.io/github/stars/proxmox/pmg-docs?style=social&color=white)](https://github.com/proxmox/pmg-docs/stargazers) | **Leading open-source email security solution** — full-featured mail proxy (spam, virus, phishing), web quarantine, DKIM, LDAP, AGPLv3 |
